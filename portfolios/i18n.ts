@@ -3,7 +3,7 @@
 import type { Lang } from './types.ts';
 
 const en = {
-  title: "Victor Esteban — Software Engineer",
+  title: "Victor Esteban — Software Engineer | AI Engineer",
   skipToContent: "Skip to content",
   backToTopLabel: "Victor Esteban, back to top",
   place: "Valencia, by the sea",
@@ -46,7 +46,7 @@ const en = {
 export type UiStrings = typeof en;
 
 const es: UiStrings = {
-  title: "Victor Esteban — Software Engineer",
+  title: "Victor Esteban — Software Engineer | AI Engineer",
   skipToContent: "Saltar al contenido",
   backToTopLabel: "Victor Esteban, volver arriba",
   place: "Valencia, junto al mar",
@@ -86,7 +86,7 @@ const es: UiStrings = {
 };
 
 const va: UiStrings = {
-  title: "Victor Esteban — Software Engineer",
+  title: "Victor Esteban — Software Engineer | AI Engineer",
   skipToContent: "Anar al contingut",
   backToTopLabel: "Victor Esteban, tornar a dalt",
   place: "València, vora la mar",
