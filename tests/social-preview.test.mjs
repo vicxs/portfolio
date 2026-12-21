@@ -9,7 +9,7 @@ const indexPath = path.join(repoRoot, 'index.html');
 const html = await readFile(indexPath, 'utf8');
 
 const expectedSiteUrl = 'https://victoresteban.com/';
-const expectedTitle = 'Victor Esteban — Software Engineer';
+const expectedTitle = 'Victor Esteban — Software Engineer | AI Engineer';
 const expectedDescription =
   'Product-minded and AI-oriented software engineer. I turn what a business needs into software that works.';
 const expectedThemeColor = '#F7F5EF';

@@ -4,7 +4,7 @@ import type { Portfolio } from './types.ts';
 
 export const VICTOR: Portfolio = {
   name: "Victor Esteban",
-  role: "Software Engineer",
+  role: "Software Engineer | AI Engineer",
   location: { en: "Valencia, Spain", es: "Valencia, España", va: "València, Espanya" },
   linkedin: "linkedin.com/in/victorestebann",
   github: "github.com/vicxs",

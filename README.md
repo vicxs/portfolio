@@ -1,6 +1,6 @@
 # Portfolio — Victor Esteban
 
-Personal portfolio site. Software Engineer · Backend / Integration / Production.
+Personal portfolio site. Software Engineer | AI Engineer · Backend / Integration / Production.
 
 **Live:** https://victoresteban.com/
 
